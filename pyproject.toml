@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ldapaudit"
+version = "1.0.0"
+description = "Audit domain controller LDAP: signing, LDAPS channel binding, anonymous search, cleartext simple binds, LDAPS / TLS and functional levels — with or without an account."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "BegdeBekir"}]
+keywords = ["pentest", "security", "network", "active-directory", "ldap", "ldap-signing", "channel-binding", "ntlm-relay"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BegdeBekir/LDAPAudit"
+Issues = "https://github.com/BegdeBekir/LDAPAudit/issues"
+
+[project.scripts]
+ldapaudit = "ldapaudit.cli:main"
+
+[tool.setuptools]
+packages = ["ldapaudit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
