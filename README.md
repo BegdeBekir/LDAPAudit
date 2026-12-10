@@ -4,6 +4,10 @@
 
 **Audit domain controller LDAP: signing, LDAPS channel binding, anonymous search, cleartext simple binds, LDAPS / TLS and functional levels — with or without an account.**
 
+![LDAPAudit — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 LDAP on domain controllers decides whether NTLM relay turns into domain compromise. If LDAP signing is not required,
 an NTLM authentication coerced from any computer (PetitPotam, PrinterBug, WebDAV) or caught with mitm6 / WPAD can be
 relayed to LDAP to create computer accounts, configure resource-based constrained delegation or write shadow
